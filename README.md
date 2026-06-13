@@ -28,6 +28,4 @@ Sitio web desarrollado para recopilar y compartir los momentos más importantes 
 
 ## Autor
 
-Mtra. Leticia Chávez Villavicencio
-
-Ciclo Escolar 2025 - 2026
+Vania Cortina Chavez
