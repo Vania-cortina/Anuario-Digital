@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memorias Escolares 2025-2026</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+<script src="js/app.js"></script>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div id="login">
+
+    <div class="login-box">
+
+        <h2>📚 Memorias Escolares</h2>
+
+        <h3>Mtra. Leticia Chávez</h3>
+
+        <input
+        type="password"
+        id="password"
+        placeholder="Contraseña">
+
+        <button onclick="validar()">
+            Entrar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div id="contenido">
+
+<header>
+
+    <h1>Jardín de Niños "Pablo Neruda"</h1>
+
+    <h2>1er Grado | Ciclo Escolar 2025 - 2026</h2>
+
+    <img
+    src="img/fotogrupal.png"
+    class="foto-grupal"
+    alt="Foto Grupal">
+
+</header>
+
+<section class="hero">
+
+<h2>Un año lleno de aprendizaje y diversión</h2>
+
+<p>
+Cada fotografía representa momentos únicos
+vividos por nuestros alumnos durante este
+maravilloso ciclo escolar.
+</p>
+
+</section>
+
+<!-- MENÚ DE MESES -->
+
+<div class="menu-meses">
+<button onclick="mostrarMes('noviembre')">Noviembre</button>
+<button onclick="mostrarMes('diciembre')">Diciembre</button>
+<button onclick="mostrarMes('enero')">Enero</button>
+<button onclick="mostrarMes('febrero')">Febrero</button>
+<button onclick="mostrarMes('marzo')">Marzo</button>
+<button onclick="mostrarMes('abril')">Abril</button>
+<button onclick="mostrarMes('mayo')">Mayo</button>
+<button onclick="mostrarMes('junio')">Junio</button>
+
+</div>
+
+<!-- NOVIEMBRE -->
+
+<section id="noviembre" class="contenido-mes">
+
+<h2>Noviembre</h2>
+
+<div class="galeria">
+
+<img src="img/noviembre/1.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/2.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/3.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/4.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/5.jpeg" onclick="abrir(this.src)">
+<img src="img/noviembre/6.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/7.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/8.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/9.jpg" onclick="abrir(this.src)">
+<img src="img/noviembre/10.jpg" onclick="abrir(this.src)">
+
+</div>
+
+</section>
+
+<!-- DICIEMBRE -->
+
+<section id="diciembre" class="contenido-mes">
+
+<h2>Diciembre</h2>
+
+<div class="galeria">
+
+<img src="img/diciembre/1.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/2.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/3.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/4.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/5.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/6.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/7.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/8.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/9.jpg" onclick="abrir(this.src)">
+<img src="img/diciembre/10.jpg" onclick="abrir(this.src)">
+
+</div>
+
+<!-- Video -->
+
+    <div class="video-especial">
+
+        <h3>🎥 Celebración de Navidad</h3>
+
+        <video controls>
+
+            <source
+            src="videos/festivalDIC.mp4"
+            type="video/mp4">
+
+        </video>
+
+    </div>
+</section>
+
+<!-- ENERO -->
+
+<section id="enero" class="contenido-mes">
+
+<h2>Enero</h2>
+
+<div class="galeria">
+
+<img src="img/enero/1.jpg" onclick="abrir(this.src)">
+<img src="img/enero/2.jpg" onclick="abrir(this.src)">
+<img src="img/enero/3.jpg" onclick="abrir(this.src)">
+<img src="img/enero/4.jpg" onclick="abrir(this.src)">
+<img src="img/enero/5.jpg" onclick="abrir(this.src)">
+<img src="img/enero/6.jpg" onclick="abrir(this.src)">
+<img src="img/enero/7.jpg" onclick="abrir(this.src)">
+<img src="img/enero/8.jpg" onclick="abrir(this.src)">
+<img src="img/enero/9.jpg" onclick="abrir(this.src)">
+<img src="img/enero/10.jpg" onclick="abrir(this.src)">
+
+</div>
+<!-- Video -->
+
+    <div class="video-especial">
+
+        <h3>🎥 ACTIVIDAD</h3>
+
+        <video controls>
+
+            <source
+            src="videos/enero.mp4"
+            type="video/mp4">
+
+        </video>
+
+    </div>
+</section>
+
+<!-- FEBRERO -->
+
+<section id="febrero" class="contenido-mes">
+
+<h2>Febrero</h2>
+
+<div class="galeria">
+
+<img src="img/febrero/1.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/2.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/3.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/4.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/5.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/6.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/7.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/8.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/9.jpg" onclick="abrir(this.src)">
+<img src="img/febrero/10.jpeg" onclick="abrir(this.src)">
+
+</div>
+
+<div class="video-especial">
+
+    <h2>🎥 TRABALENGUAS</h2>
+
+    <video class="video-vertical" controls>
+        <source src="videos/febrero.mp4" type="video/mp4">
+    </video>
+
+</div>
+</section>
+
+<!-- MARZO -->
+
+<section id="marzo" class="contenido-mes">
+
+<h2>Marzo</h2>
+
+<div class="galeria">
+
+<img src="img/marzo/1.jpg" onclick="abrir(this.src)">
+<img src="img/marzo/2.jpg" onclick="abrir(this.src)">
+<img src="img/marzo/3.jpg" onclick="abrir(this.src)">
+<img src="img/marzo/4.jpg" onclick="abrir(this.src)">
+<img src="img/marzo/5.jpg" onclick="abrir(this.src)">
+
+</div>
+
+</section>
+
+<!-- ABRIL -->
+
+<section id="abril" class="contenido-mes">
+
+<h2>Abril</h2>
+
+<div class="galeria">
+
+<img src="img/abril/1.jpg" onclick="abrir(this.src)">
+<img src="img/abril/2.jpg" onclick="abrir(this.src)">
+<img src="img/abril/3.jpg" onclick="abrir(this.src)">
+<img src="img/abril/4.jpg" onclick="abrir(this.src)">
+<img src="img/abril/5.jpg" onclick="abrir(this.src)">
+<img src="img/abril/6.jpg" onclick="abrir(this.src)">
+<img src="img/abril/7.jpg" onclick="abrir(this.src)">
+<img src="img/abril/8.jpg" onclick="abrir(this.src)">
+<img src="img/abril/9.jpg" onclick="abrir(this.src)">
+<img src="img/abril/10.jpg" onclick="abrir(this.src)">
+
+</div>
+
+<!-- Video -->
+
+<div class="video-especial">
+
+    <h2>🎥 DIA DEL NIÑO</h2>
+
+    <video class="video-vertical" controls>
+        <source src="videos/super.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+</section>
+
+<!-- MAYO -->
+
+<section id="mayo" class="contenido-mes">
+
+<h2>Mayo</h2>
+
+<div class="galeria">
+
+<img src="img/mayo/1.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/2.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/3.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/4.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/5.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/6.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/7.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/8.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/9.jpg" onclick="abrir(this.src)">
+<img src="img/mayo/10.jpg" onclick="abrir(this.src)">
+
+</div>
+<!-- Video -->
+
+<div class="video-especial">
+
+    <h2>🎥 CARNAVAL</h2>
+
+    <video class="video-vertical" controls>
+        <source src="videos/festivalCARNAVAL.mp4" type="video/mp4">
+    </video>
+
+</div>
+    
+</section>
+
+<!-- JUNIO -->
+
+<section id="junio" class="contenido-mes">
+
+<h2>Junio</h2>
+
+<div class="galeria">
+
+<img src="img/junio/1.jpg" onclick="abrir(this.src)">
+<img src="img/junio/2.jpg" onclick="abrir(this.src)">
+
+</div>
+
+<!-- Video -->
+<div class="video-especial">
+
+    <h2>🎥 EXPERIMENTOS</h2>
+
+    <video class="video-vertical" controls>
+        <source src="videos/experimento.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+<div class="video-especial">
+
+    <h3>🎥 FUTBOL</h3>
+
+    <video controls>
+
+        <source
+        src="videos/futbol.mp4"
+        type="video/mp4">
+
+    </video>
+
+</div>
+
+</section>
+
+<section class="mensaje-final">
+
+    <div class="comic-card">
+
+        <div class="pow">
+        POW!
+        </div>
+
+        <div class="comic-tag">
+            ⭐ FIN DE LA AVENTURA ⭐
+        </div>
+
+        <h2>Mensaje Final</h2>
+
+        <p class="saludo">
+            Queridas familias y queridos alumnos:
+        </p>
+
+        <p>
+            Hoy cerramos un capítulo muy especial lleno de experiencias,
+            descubrimientos, juegos, aprendizajes y momentos inolvidables.
+        </p>
+
+        <p>
+            A lo largo de este ciclo escolar, cada uno de nuestros pequeños
+            dio pasos importantes en su desarrollo, demostrando entusiasmo,
+            creatividad, curiosidad y muchas ganas de aprender.
+        </p>
+
+        <p>
+            Que continúen disfrutando cada nueva aventura, conservando
+            la alegría de aprender y la confianza en todo lo que son
+            capaces de lograr.
+        </p>
+
+        <div class="firma">
+
+            <h3>Mtra. Leticia Chávez Villavicencio</h3>
+
+            <span>Ciclo Escolar 2025 - 2026</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<!-- LIGHTBOX -->
+
+<div id="lightbox">
+
+<span onclick="cerrar()">✖</span>
+
+<img id="imagenGrande">
+
+</div>
+
+</body>
+</html>
